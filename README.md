@@ -38,7 +38,7 @@ Android, iPhone, iPad, Mac, Windows and web. Free, offline, no account, no ads.
 | --- | --- |
 | Programmes | Computer (BCT), Electrical (BEL), Electronics (BEI), Civil (BCE), Mechanical (BME) |
 | Subjects | 262, new and old course |
-| Questions | 35,768, in 220 subjects |
+| Questions | 35,771, in 220 subjects |
 | Original papers | 3,416, up to 2083 Kartik |
 
 Some questions were typed by hand. Most were read from the scans by computer, so a word can be wrong. The original paper is always there to check. 42 subjects have no papers yet.
