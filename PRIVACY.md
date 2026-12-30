@@ -1,12 +1,12 @@
 # IOE Vault privacy policy
 
-Effective 27 December 2026. Developer: Bishwo Bhusal. App: IOE Vault (`com.beesh.ioevault`) for Android, iPhone, iPad, Mac, Windows and the web.
+Effective 31 December 2026. Developer: Bishwo Bhusal. App: IOE Vault (`com.beesh.ioevault`) for Android, iPhone, iPad, Mac, Windows and the web.
 
 **IOE Vault collects nothing.** There are no accounts, no ads and no analytics, and the app does not send, share or sell any information about you.
 
 ## What stays on your device
 
-Your settings (programme, theme, text size and so on) and the subjects you opened last are saved only on your device. Settings, Reset clears them, and so does uninstalling the app.
+Your settings (programme, theme, text size and so on), the subjects you opened last and the questions you mark as Done or Later are saved only on your device. Settings, Reset clears the settings but keeps your marks. Uninstalling the app clears everything.
 
 ## Internet and permissions
 

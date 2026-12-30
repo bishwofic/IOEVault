@@ -14,7 +14,7 @@ Android, iPhone, iPad, Mac, Windows and web. Free, offline, no account, no ads.
 
 <p align="center">
 <img src="docs/light-home.jpg" width="24%" alt="Home screen in light mode">
-<img src="docs/light-paper.jpg" width="24%" alt="A 2083 Kartik Mathematics I paper with typed questions">
+<img src="docs/light-paper.jpg" width="24%" alt="A 2083 Kartik Mathematics I paper with its questions">
 <img src="docs/light-original.jpg" width="24%" alt="The original scanned paper open in the app">
 <img src="docs/light-most-asked.jpg" width="24%" alt="Most asked questions">
 </p>
@@ -28,7 +28,8 @@ Android, iPhone, iPad, Mac, Windows and web. Free, offline, no account, no ads.
 | **Original papers** | 3,416 scanned papers open inside the app, one tap from their questions. Pinch or double-tap to zoom |
 | **Most asked** | The questions that keep coming back, with a count and the years |
 | **Search and filters** | Search every subject at once, or filter by chapter, year, marks and type |
-| **Maths and figures** | Integrals, matrices and circuits look the way they do in a textbook |
+| **Maths and figures** | Questions are text with proper formulas, and drawings sit right under them. Some harder ones still show the original print |
+| **Done and Later** | Mark what you have practised and what to come back to, and see only what is left |
 | **Offline** | Everything ships with the app. The Android app does not even ask for internet access |
 
 ## What is in it
@@ -37,10 +38,10 @@ Android, iPhone, iPad, Mac, Windows and web. Free, offline, no account, no ads.
 | --- | --- |
 | Programmes | Computer (BCT), Electrical (BEL), Electronics (BEI), Civil (BCE), Mechanical (BME) |
 | Subjects | 262, new and old course |
-| Typed questions | 3,144, with 177 figures |
+| Questions | 35,768, in 220 subjects |
 | Original papers | 3,416, up to 2083 Kartik |
 
-Typed questions cover 46 subjects so far. Most of the others have their original papers, and some have nothing yet.
+Some questions were typed by hand. Most were read from the scans by computer, so a word can be wrong. The original paper is always there to check. 42 subjects have no papers yet.
 
 ## Light and dark
 
