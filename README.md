@@ -51,7 +51,7 @@ Typed questions cover 46 subjects so far. Most of the others have their original
 <img src="docs/dark-most-asked.jpg" width="24%" alt="Most asked in dark mode">
 </p>
 
-Original papers follow dark mode too, so they are easy on the eyes at night.
+Original papers stay white, just as they were scanned.
 
 <p align="center"><img src="docs/desktop-home.jpg" width="88%" alt="IOE Vault on a computer"></p>
 
