@@ -63,7 +63,7 @@ Original papers stay white, just as they were scanned.
 
 ## Credits
 
-Exam papers belong to the Institute of Engineering, Tribhuvan University. Papers were gathered from public student archives, including ioepyqs and digitalnce.com. Maths is drawn with [KaTeX](https://katex.org) and scanned pages with a decoder from [PDF.js](https://github.com/mozilla/pdf.js).
+Exam papers belong to the Institute of Engineering, Tribhuvan University. Papers were gathered from public student archives, including ioepyqs and digitalnce.com. Maths is drawn with [KaTeX](https://katex.org).
 
 IOE Vault is not an official app and is not linked to the Institute of Engineering or Tribhuvan University.
 
